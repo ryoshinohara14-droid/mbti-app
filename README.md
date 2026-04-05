@@ -1,50 +1,50 @@
-# Welcome to your Expo app 👋
+# 16タイプ診断アプリ
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## ファイル構成
 
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+mbti-final/
+├── package.json
+├── app.json
+├── babel.config.js
+├── tsconfig.json
+├── app/
+│   ├── _layout.tsx      # Stack ナビ設定
+│   ├── index.tsx        # Home画面
+│   ├── quiz.tsx         # Quiz画面
+│   ├── result.tsx       # Result画面
+│   └── type-detail.tsx  # TypeDetail画面
+└── src/
+    ├── data/
+    │   ├── questions.ts
+    │   └── resultData.ts
+    ├── utils/
+    │   ├── diagnosis.ts
+    │   └── theme.ts
+    └── components/
+        └── ProgressBar.tsx
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 既存Expoテンプレートへの適用手順
 
-## Learn more
+```bash
+# 1. 不要な初期ファイルを削除
+rm -rf app/ components/ constants/ hooks/
 
-To learn more about developing your project with Expo, look at the following resources:
+# 2. このZIPの内容をすべてコピー
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+# 3. 依存インストール
+npm install
 
-## Join the community
+# 4. 起動
+npx expo start
+```
 
-Join our community of developers creating universal apps.
+## 起動方法
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+| 方法 | 手順 |
+|------|------|
+| Expo Go (実機) | QRコードをスキャン |
+| iOS シミュレーター | i キー |
+| Android エミュレーター | a キー |
+| ブラウザ確認 | w キー |
